@@ -1,8 +1,8 @@
 # Bunga untuk Aliaa
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-buka%20bunganya-ff5c8d?style=for-the-badge)](https://muhzarx.github.io/bunga-untuk-aliaa/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-buka%20bunganya-ff5c8d?style=for-the-badge)](https://Muhzarx.github.io/bunga-untuk-aliaa/)
 
-**Live demo:** https://USERNAME.github.io/NAMA-REPO/
+**Live demo:** https://Muhzarx.github.io/bunga-untuk-aliaa/
 
 > Ganti `USERNAME` dengan username GitHub kamu dan `NAMA-REPO` dengan nama repository-nya (di dua tempat di atas), supaya link demonya jalan.
 
