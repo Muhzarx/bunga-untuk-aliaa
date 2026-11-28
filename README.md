@@ -1,6 +1,6 @@
 # Bunga untuk Aliaa
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-buka%20bunganya-ff5c8d?style=for-the-badge)](https://USERNAME.github.io/NAMA-REPO/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-buka%20bunganya-ff5c8d?style=for-the-badge)](https://muhzarx.github.io/bunga-untuk-aliaa/)
 
 **Live demo:** https://USERNAME.github.io/NAMA-REPO/
 
